@@ -1,0 +1,16 @@
+# Build outputs and local toolchain
+build/
+tools/
+downloads/
+*.keystore
+*.jks
+
+# Captures / logs / personal data
+capture/
+*.log
+bugreport*.zip
+
+# OS / editor
+.DS_Store
+.idea/
+*.iml
